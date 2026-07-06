@@ -1,2 +1,2 @@
 # Verifica-o-par-ou-impar
-Par ou ímpar
+Faz a verificação atomática de até 10 números se são par ou ímpar
